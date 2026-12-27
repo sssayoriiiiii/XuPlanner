@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/card"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+ android:gravity="center_vertical" android:background="@drawable/today_panel" android:padding="13dp">
+ <TextView android:id="@+id/card_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="序 · 今天" android:textColor="#285CD9" android:textStyle="bold" android:textSize="13sp" android:singleLine="true"/>
+ <TextView android:id="@+id/card_main" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="打开序，查看今天" android:textColor="#162744" android:layout_marginTop="5dp" android:textStyle="bold" android:textSize="17sp" android:maxLines="1" android:ellipsize="end"/>
+ <TextView android:id="@+id/card_task" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="日程与待办" android:textColor="#586984" android:textSize="13sp" android:layout_marginTop="4dp" android:maxLines="1" android:ellipsize="end"/>
+</LinearLayout>

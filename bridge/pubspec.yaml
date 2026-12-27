@@ -1,0 +1,7 @@
+name: xu_bridge
+publish_to: none
+environment:
+  sdk: ^3.14.3
+dependencies:
+  ffi: ^2.2.0
+  crypto: ^3.0.7

@@ -1,0 +1,166 @@
+{
+  "format": "xu-0.3",
+  "nodes": [
+    {
+      "id": 1,
+      "parent": 0,
+      "name": "大学课程",
+      "folder": true
+    },
+    {
+      "id": 2,
+      "parent": 1,
+      "name": "准备英文产品介绍",
+      "body": "## 课堂展示\n用 **三分钟** 讲清楚一件日常用品的用途。先说遇到的问题，再演示解决方法。\n\n- [x] 选好展示物品\n- [ ] 写出英文提纲\n- [ ] 录一遍试讲\n\n> 留出最后 30 秒，回答同学的问题。",
+      "len": 75,
+      "done": false,
+      "actual": 0,
+      "due": 7,
+      "folder": false,
+      "mode": 1
+    },
+    {
+      "id": 3,
+      "parent": 2,
+      "name": "选好展示物品",
+      "body": "保温杯，带一杯热水到教室。",
+      "len": 15,
+      "done": true,
+      "actual": 15,
+      "due": null,
+      "folder": false,
+      "mode": 1
+    },
+    {
+      "id": 4,
+      "parent": 2,
+      "name": "写出英文提纲",
+      "body": "开场从一个问题开始。",
+      "len": 30,
+      "done": false,
+      "actual": 0,
+      "due": null,
+      "folder": false,
+      "mode": 1
+    },
+    {
+      "id": 5,
+      "parent": 2,
+      "name": "录一遍试讲",
+      "body": "听录音，检查语速和停顿。",
+      "len": 30,
+      "done": false,
+      "actual": 0,
+      "due": null,
+      "folder": false,
+      "mode": 1
+    },
+    {
+      "id": 6,
+      "parent": 1,
+      "name": "复习听力笔记",
+      "body": "复听第三单元，把没听清的句子记下来。",
+      "len": 30,
+      "done": false,
+      "actual": 0,
+      "due": null,
+      "folder": false,
+      "mode": 1
+    },
+    {
+      "id": 7,
+      "parent": 0,
+      "name": "生活",
+      "folder": true
+    },
+    {
+      "id": 8,
+      "parent": 7,
+      "name": "去图书馆还书",
+      "body": "记得带校园卡。",
+      "len": 15,
+      "done": false,
+      "actual": 0,
+      "due": null,
+      "folder": false,
+      "mode": 1
+    },
+    {
+      "id": 9,
+      "parent": 7,
+      "name": "周末散步",
+      "body": "沿着河边走一圈。",
+      "len": 45,
+      "done": false,
+      "actual": 0,
+      "due": null,
+      "folder": false,
+      "mode": 1
+    }
+  ],
+  "slots": [
+    {
+      "id": 10,
+      "k": 1,
+      "tid": 2,
+      "d": 4,
+      "t": 840,
+      "len": 45
+    },
+    {
+      "id": 11,
+      "k": 1,
+      "tid": 2,
+      "d": 5,
+      "t": 600,
+      "len": 30
+    },
+    {
+      "id": 12,
+      "k": 0,
+      "d": 4,
+      "t": 1080,
+      "len": 90,
+      "name": "老友聚餐",
+      "loc": "学校东门",
+      "color": 2
+    },
+    {
+      "id": 13,
+      "k": 2,
+      "d": 4,
+      "t": 590,
+      "len": 95,
+      "name": "沟通与表达",
+      "loc": "示例教学楼",
+      "color": 3
+    }
+  ],
+  "next": 14,
+  "start": 0,
+  "style": 0,
+  "zoom": 72,
+  "last": [
+    0,
+    2,
+    4
+  ],
+  "lastTask": 2,
+  "templates": [
+    {
+      "name": "默认作息",
+      "rows": [
+        "08:00-08:45",
+        "08:50-09:35",
+        "09:50-10:35",
+        "10:40-11:25",
+        "11:30-12:15",
+        "14:00-14:45",
+        "14:50-15:35"
+      ]
+    }
+  ],
+  "active": 0,
+  "term": null,
+  "weeks": 20
+}
